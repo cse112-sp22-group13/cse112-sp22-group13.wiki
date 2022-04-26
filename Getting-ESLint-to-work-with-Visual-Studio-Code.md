@@ -1,4 +1,4 @@
-Using ESLint with Visual Studio Code is a great way to make sure your Pull Requests won't get flagged for having one little issue with spacing. Here's how to get ESLint to work right in your very own IDE so you can see errors that you make as you type.
+Using ESLint with Visual Studio Code is a great way to make sure your Pull Requests won't get flagged for having one little issue with spacing. Here's how to get ESLint to work right in your very own IDE so you can see errors that you make as you type. Note that you should only need to do this once.
 ### Requirements
 - [Visual Studio Code](https://code.visualstudio.com/)
   - The [ESLint Package](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) for Visual Studio Code
