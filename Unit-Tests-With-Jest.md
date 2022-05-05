@@ -4,8 +4,7 @@ Unit testing with Jest can help you test the basic functionality of your code. T
 
 Note: This section assumes you have [npm](https://nodejs.org/) installed and are using [Visual Studio Code](https://code.visualstudio.com/). 
 
-To install Jest, run `npm install --save-dev jest`. 
-You will likely also need JSDom for interacting with web elements, which can be installed with `npm install --save-dev jest-environment-jsdom`.
+To install Jest and JSDom, run `npm install`.
 
 # Writing Jest Tests
 
